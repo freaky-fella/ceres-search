@@ -4,4 +4,4 @@ Yicheng:
 
 Tristan:
 
-Isaac:
+Isaac: Tristan and I collaborated to make the data set into a usable arrray. 
