@@ -1,7 +1,7 @@
 # Ceres Search
 
-Yicheng:
+Yicheng: Im gay
 
-Tristan:
+Tristan: Me and Isaac colaborated to make the data set into a usuable array.
 
 Isaac:
