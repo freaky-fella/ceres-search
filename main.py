@@ -45,7 +45,7 @@ def count_xmas(grid):
                         
     return count
 
-# --- Test with your previous grid ---
+# --- Test with grid ---
 sample_grid = [
     "MMMSXXMASM",
     "MSAMXMSMSA",
